@@ -1,0 +1,3247 @@
+{
+  "project": "BALDUR HUNT",
+  "version": "1.0",
+  "format": "PNG RGB, original pixel resolution",
+  "assets": [
+    {
+      "id": "00_reference__home",
+      "path": "00_reference/home.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__exploration",
+      "path": "00_reference/exploration.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__market",
+      "path": "00_reference/market.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__museum",
+      "path": "00_reference/museum.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__inscriptions",
+      "path": "00_reference/inscriptions.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__mythics",
+      "path": "00_reference/mythics.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__shop",
+      "path": "00_reference/shop.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        941
+      ],
+      "width": 1672,
+      "height": 941,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__original_map",
+      "path": "00_reference/original_map.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        0,
+        0,
+        1810,
+        1440
+      ],
+      "width": 1810,
+      "height": 1440,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "00_reference__original_nav",
+      "path": "00_reference/original_nav.png",
+      "source": "image(6).webp",
+      "source_crop_px": [
+        0,
+        0,
+        984,
+        78
+      ],
+      "width": 984,
+      "height": 78,
+      "kind": "reference",
+      "note": "Pagina originală, cu UI; pentru referință, nu interfață implementată."
+    },
+    {
+      "id": "01_brand__baldur_logo_512",
+      "path": "01_brand/baldur_logo_512.png",
+      "source": "BALDUR_logo_512.png",
+      "source_crop_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "width": 512,
+      "height": 512,
+      "kind": "logo",
+      "note": "Logo original, fundal existent păstrat."
+    },
+    {
+      "id": "01_brand__baldur_three_spheres_hd",
+      "path": "01_brand/baldur_three_spheres_hd.png",
+      "source": "a_detailed_dramatic_close_up_of_an_ornate_circula.png",
+      "source_crop_px": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "width": 1254,
+      "height": 1254,
+      "kind": "logo",
+      "note": "Artwork original HD 1254 x 1254."
+    },
+    {
+      "id": "01_brand__baldur_three_spheres_alt_hd",
+      "path": "01_brand/baldur_three_spheres_alt_hd.png",
+      "source": "a_highly_detailed_cinematic_close_up_of_a_mysteri.png",
+      "source_crop_px": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "width": 1254,
+      "height": 1254,
+      "kind": "logo",
+      "note": "Variantă alternativă originală HD."
+    },
+    {
+      "id": "02_maps__original_island_map",
+      "path": "02_maps/original_island_map.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        271,
+        225,
+        1701,
+        1240
+      ],
+      "width": 1430,
+      "height": 1015,
+      "kind": "map",
+      "note": "Hartă originală; nume și marcaje integrate în imagine."
+    },
+    {
+      "id": "02_maps__home_island_map",
+      "path": "02_maps/home_island_map.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        645,
+        77,
+        1590,
+        631
+      ],
+      "width": 945,
+      "height": 554,
+      "kind": "map",
+      "note": "Hartă concept homepage, cu etichete și marcaje."
+    },
+    {
+      "id": "02_maps__exploration_island_map",
+      "path": "02_maps/exploration_island_map.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        294,
+        100,
+        1196,
+        748
+      ],
+      "width": 902,
+      "height": 648,
+      "kind": "map",
+      "note": "Hartă concept explorare; include selecția zonei."
+    },
+    {
+      "id": "02_maps__museum_origin_map",
+      "path": "02_maps/museum_origin_map.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1258,
+        431,
+        1631,
+        542
+      ],
+      "width": 373,
+      "height": 111,
+      "kind": "map",
+      "note": "Minihartă din panoul relicvei."
+    },
+    {
+      "id": "02_maps__mythics_origin_map",
+      "path": "02_maps/mythics_origin_map.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1306,
+        304,
+        1651,
+        395
+      ],
+      "width": 345,
+      "height": 91,
+      "kind": "map",
+      "note": "Minihartă din panoul Mythics."
+    },
+    {
+      "id": "01_brand__original_header_emblem",
+      "path": "01_brand/original_header_emblem.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        13,
+        13,
+        97,
+        94
+      ],
+      "width": 84,
+      "height": 81,
+      "kind": "icon",
+      "note": "Emblema din captura jocului."
+    },
+    {
+      "id": "02_maps__points__shepherds_fold",
+      "path": "02_maps/points/shepherds_fold.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        328,
+        535,
+        458,
+        609
+      ],
+      "width": 130,
+      "height": 74,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__ferrymans_ash",
+      "path": "02_maps/points/ferrymans_ash.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        564,
+        536,
+        678,
+        617
+      ],
+      "width": 114,
+      "height": 81,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__salt_crypt",
+      "path": "02_maps/points/salt_crypt.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        600,
+        368,
+        691,
+        451
+      ],
+      "width": 91,
+      "height": 83,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__frost_quarry",
+      "path": "02_maps/points/frost_quarry.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        967,
+        287,
+        1096,
+        360
+      ],
+      "width": 129,
+      "height": 73,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__cold_beacon",
+      "path": "02_maps/points/cold_beacon.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        1341,
+        556,
+        1451,
+        629
+      ],
+      "width": 110,
+      "height": 73,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__raven_barrow",
+      "path": "02_maps/points/raven_barrow.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        448,
+        700,
+        523,
+        774
+      ],
+      "width": 75,
+      "height": 74,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__longship_rest",
+      "path": "02_maps/points/longship_rest.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        499,
+        944,
+        595,
+        1031
+      ],
+      "width": 96,
+      "height": 87,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__tilted_stones",
+      "path": "02_maps/points/tilted_stones.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        858,
+        868,
+        955,
+        945
+      ],
+      "width": 97,
+      "height": 77,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__smiths_hollow",
+      "path": "02_maps/points/smiths_hollow.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        1192,
+        916,
+        1295,
+        993
+      ],
+      "width": 103,
+      "height": 77,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__drowned_stair",
+      "path": "02_maps/points/drowned_stair.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        1458,
+        834,
+        1572,
+        908
+      ],
+      "width": 114,
+      "height": 74,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "02_maps__points__three_spheres_lake",
+      "path": "02_maps/points/three_spheres_lake.png",
+      "source": "image(5).webp",
+      "source_crop_px": [
+        745,
+        588,
+        1132,
+        823
+      ],
+      "width": 387,
+      "height": 235,
+      "kind": "map_detail",
+      "note": "Fragment de hartă; fundalul terenului este inclus."
+    },
+    {
+      "id": "03_banners__home_hero",
+      "path": "03_banners/home_hero.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        16,
+        79,
+        1654,
+        643
+      ],
+      "width": 1638,
+      "height": 564,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__exploration_overview",
+      "path": "03_banners/exploration_overview.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        24,
+        86,
+        1200,
+        749
+      ],
+      "width": 1176,
+      "height": 663,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__tilted_stones_landscape",
+      "path": "03_banners/tilted_stones_landscape.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1225,
+        118,
+        1627,
+        229
+      ],
+      "width": 402,
+      "height": 111,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__market_featured_auction",
+      "path": "03_banners/market_featured_auction.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        852,
+        80,
+        1621,
+        274
+      ],
+      "width": 769,
+      "height": 194,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__market_temple_landscape",
+      "path": "03_banners/market_temple_landscape.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        537,
+        73,
+        827,
+        223
+      ],
+      "width": 290,
+      "height": 150,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__museum_hall",
+      "path": "03_banners/museum_hall.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        429,
+        60,
+        1218,
+        323
+      ],
+      "width": 789,
+      "height": 263,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__inscription_archive_hall",
+      "path": "03_banners/inscription_archive_hall.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        487,
+        58,
+        1652,
+        308
+      ],
+      "width": 1165,
+      "height": 250,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__island_lore_landscape",
+      "path": "03_banners/island_lore_landscape.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1317,
+        338,
+        1636,
+        434
+      ],
+      "width": 319,
+      "height": 96,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__mythic_vault_hall",
+      "path": "03_banners/mythic_vault_hall.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        393,
+        58,
+        995,
+        340
+      ],
+      "width": 602,
+      "height": 282,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__explorer_bundle_banner",
+      "path": "03_banners/explorer_bundle_banner.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        416,
+        73,
+        1475,
+        321
+      ],
+      "width": 1059,
+      "height": 248,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__shop_portal_landscape",
+      "path": "03_banners/shop_portal_landscape.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1489,
+        78,
+        1666,
+        331
+      ],
+      "width": 177,
+      "height": 253,
+      "kind": "banner",
+      "note": "Crop din concept; poate conține text, ornamente sau UI."
+    },
+    {
+      "id": "03_banners__home_discover_relics_card",
+      "path": "03_banners/home_discover_relics_card.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        229,
+        655,
+        610,
+        847
+      ],
+      "width": 381,
+      "height": 192,
+      "kind": "card",
+      "note": ""
+    },
+    {
+      "id": "04_relics__home__discover_relics",
+      "path": "04_relics/home/discover_relics.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        241,
+        676,
+        389,
+        827
+      ],
+      "width": 148,
+      "height": 151,
+      "kind": "artwork",
+      "note": "Crop al ilustrației din card; fundalul original este păstrat."
+    },
+    {
+      "id": "03_banners__home_trade_market_card",
+      "path": "03_banners/home_trade_market_card.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        636,
+        655,
+        1028,
+        847
+      ],
+      "width": 392,
+      "height": 192,
+      "kind": "card",
+      "note": ""
+    },
+    {
+      "id": "04_relics__home__trade_market",
+      "path": "04_relics/home/trade_market.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        648,
+        677,
+        794,
+        827
+      ],
+      "width": 146,
+      "height": 150,
+      "kind": "artwork",
+      "note": "Crop al ilustrației din card; fundalul original este păstrat."
+    },
+    {
+      "id": "03_banners__home_unlock_maps_card",
+      "path": "03_banners/home_unlock_maps_card.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        1053,
+        655,
+        1439,
+        847
+      ],
+      "width": 386,
+      "height": 192,
+      "kind": "card",
+      "note": ""
+    },
+    {
+      "id": "04_relics__home__unlock_maps",
+      "path": "04_relics/home/unlock_maps.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        1066,
+        675,
+        1230,
+        823
+      ],
+      "width": 164,
+      "height": 148,
+      "kind": "artwork",
+      "note": "Crop al ilustrației din card; fundalul original este păstrat."
+    },
+    {
+      "id": "05_cards__market__pioneers_sovereign_coin",
+      "path": "05_cards/market/pioneers_sovereign_coin.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        344,
+        370,
+        590,
+        639
+      ],
+      "width": 246,
+      "height": 269,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__pioneers_sovereign_coin",
+      "path": "04_relics/market/pioneers_sovereign_coin.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        352,
+        403,
+        582,
+        519
+      ],
+      "width": 230,
+      "height": 116,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__worldroot_medallion",
+      "path": "05_cards/market/worldroot_medallion.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        604,
+        370,
+        847,
+        639
+      ],
+      "width": 243,
+      "height": 269,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__worldroot_medallion",
+      "path": "04_relics/market/worldroot_medallion.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        612,
+        403,
+        839,
+        519
+      ],
+      "width": 227,
+      "height": 116,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__tidekeepers_ring",
+      "path": "05_cards/market/tidekeepers_ring.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        860,
+        370,
+        1106,
+        639
+      ],
+      "width": 246,
+      "height": 269,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__tidekeepers_ring",
+      "path": "04_relics/market/tidekeepers_ring.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        868,
+        403,
+        1098,
+        519
+      ],
+      "width": 230,
+      "height": 116,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__chart_of_lost_currents",
+      "path": "05_cards/market/chart_of_lost_currents.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1116,
+        370,
+        1361,
+        639
+      ],
+      "width": 245,
+      "height": 269,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__chart_of_lost_currents",
+      "path": "04_relics/market/chart_of_lost_currents.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1124,
+        403,
+        1352,
+        519
+      ],
+      "width": 228,
+      "height": 116,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__fallen_oracle_mask",
+      "path": "05_cards/market/fallen_oracle_mask.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1373,
+        370,
+        1620,
+        639
+      ],
+      "width": 247,
+      "height": 269,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__fallen_oracle_mask",
+      "path": "04_relics/market/fallen_oracle_mask.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1381,
+        403,
+        1612,
+        519
+      ],
+      "width": 231,
+      "height": 116,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__star_sphere_fragment",
+      "path": "05_cards/market/star_sphere_fragment.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        344,
+        653,
+        590,
+        918
+      ],
+      "width": 246,
+      "height": 265,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__star_sphere_fragment",
+      "path": "04_relics/market/star_sphere_fragment.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        352,
+        685,
+        582,
+        792
+      ],
+      "width": 230,
+      "height": 107,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__crown_of_the_sunken_king",
+      "path": "05_cards/market/crown_of_the_sunken_king.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        604,
+        653,
+        847,
+        918
+      ],
+      "width": 243,
+      "height": 265,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__crown_of_the_sunken_king",
+      "path": "04_relics/market/crown_of_the_sunken_king.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        612,
+        685,
+        839,
+        792
+      ],
+      "width": 227,
+      "height": 107,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__navigators_astrolabe",
+      "path": "05_cards/market/navigators_astrolabe.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        860,
+        653,
+        1106,
+        918
+      ],
+      "width": 246,
+      "height": 265,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__navigators_astrolabe",
+      "path": "04_relics/market/navigators_astrolabe.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        868,
+        685,
+        1098,
+        792
+      ],
+      "width": 230,
+      "height": 107,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__voyagers_trade_coins",
+      "path": "05_cards/market/voyagers_trade_coins.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1116,
+        653,
+        1361,
+        918
+      ],
+      "width": 245,
+      "height": 265,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__voyagers_trade_coins",
+      "path": "04_relics/market/voyagers_trade_coins.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1124,
+        685,
+        1352,
+        792
+      ],
+      "width": 228,
+      "height": 107,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__market__mythic_inscription_scroll",
+      "path": "05_cards/market/mythic_inscription_scroll.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1373,
+        653,
+        1620,
+        918
+      ],
+      "width": 247,
+      "height": 265,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__market__mythic_inscription_scroll",
+      "path": "04_relics/market/mythic_inscription_scroll.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        1381,
+        685,
+        1612,
+        792
+      ],
+      "width": 231,
+      "height": 107,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "04_relics__market__celestial_armillary_featured",
+      "path": "04_relics/market/celestial_armillary_featured.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        860,
+        84,
+        1116,
+        272
+      ],
+      "width": 256,
+      "height": 188,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "05_cards__museum_set__orb_of_tides",
+      "path": "05_cards/museum_set/orb_of_tides.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        519,
+        443,
+        616,
+        599
+      ],
+      "width": 97,
+      "height": 156,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum_set__orb_of_tides",
+      "path": "04_relics/museum_set/orb_of_tides.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        525,
+        450,
+        611,
+        545
+      ],
+      "width": 86,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum_set__ember_sphere",
+      "path": "05_cards/museum_set/ember_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        621,
+        443,
+        717,
+        599
+      ],
+      "width": 96,
+      "height": 156,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum_set__ember_sphere",
+      "path": "04_relics/museum_set/ember_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        626,
+        450,
+        712,
+        545
+      ],
+      "width": 86,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum_set__verdant_sphere",
+      "path": "05_cards/museum_set/verdant_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        722,
+        443,
+        819,
+        599
+      ],
+      "width": 97,
+      "height": 156,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum_set__verdant_sphere",
+      "path": "04_relics/museum_set/verdant_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        727,
+        450,
+        814,
+        545
+      ],
+      "width": 87,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum_set__aether_crown",
+      "path": "05_cards/museum_set/aether_crown.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        824,
+        443,
+        920,
+        599
+      ],
+      "width": 96,
+      "height": 156,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum_set__aether_crown",
+      "path": "04_relics/museum_set/aether_crown.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        829,
+        450,
+        915,
+        545
+      ],
+      "width": 86,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum_set__balance_core_missing",
+      "path": "05_cards/museum_set/balance_core_missing.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        924,
+        443,
+        1021,
+        599
+      ],
+      "width": 97,
+      "height": 156,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum_set__balance_core_missing",
+      "path": "04_relics/museum_set/balance_core_missing.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        929,
+        450,
+        1016,
+        545
+      ],
+      "width": 87,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__orb_of_tides",
+      "path": "05_cards/museum/orb_of_tides.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        88,
+        685,
+        225,
+        858
+      ],
+      "width": 137,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__orb_of_tides",
+      "path": "04_relics/museum/orb_of_tides.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        93,
+        695,
+        220,
+        782
+      ],
+      "width": 127,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__ember_sphere",
+      "path": "05_cards/museum/ember_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        237,
+        685,
+        372,
+        858
+      ],
+      "width": 135,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__ember_sphere",
+      "path": "04_relics/museum/ember_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        242,
+        695,
+        367,
+        782
+      ],
+      "width": 125,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__verdant_sphere",
+      "path": "05_cards/museum/verdant_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        379,
+        685,
+        513,
+        858
+      ],
+      "width": 134,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__verdant_sphere",
+      "path": "04_relics/museum/verdant_sphere.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        385,
+        695,
+        508,
+        782
+      ],
+      "width": 123,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__aether_crown",
+      "path": "05_cards/museum/aether_crown.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        524,
+        685,
+        657,
+        858
+      ],
+      "width": 133,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__aether_crown",
+      "path": "04_relics/museum/aether_crown.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        529,
+        695,
+        652,
+        782
+      ],
+      "width": 123,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__sunward_relic",
+      "path": "05_cards/museum/sunward_relic.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        666,
+        685,
+        799,
+        858
+      ],
+      "width": 133,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__sunward_relic",
+      "path": "04_relics/museum/sunward_relic.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        671,
+        695,
+        794,
+        782
+      ],
+      "width": 123,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__salt_sigil",
+      "path": "05_cards/museum/salt_sigil.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        809,
+        685,
+        944,
+        858
+      ],
+      "width": 135,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__salt_sigil",
+      "path": "04_relics/museum/salt_sigil.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        814,
+        695,
+        938,
+        782
+      ],
+      "width": 124,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__ferrywalkers_token",
+      "path": "05_cards/museum/ferrywalkers_token.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        952,
+        685,
+        1088,
+        858
+      ],
+      "width": 136,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__ferrywalkers_token",
+      "path": "04_relics/museum/ferrywalkers_token.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        957,
+        695,
+        1083,
+        782
+      ],
+      "width": 126,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__museum__drowned_seal",
+      "path": "05_cards/museum/drowned_seal.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1096,
+        685,
+        1229,
+        858
+      ],
+      "width": 133,
+      "height": 173,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__museum__drowned_seal",
+      "path": "04_relics/museum/drowned_seal.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1101,
+        695,
+        1224,
+        782
+      ],
+      "width": 123,
+      "height": 87,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "04_relics__museum__orb_of_tides_detail",
+      "path": "04_relics/museum/orb_of_tides_detail.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1252,
+        101,
+        1437,
+        280
+      ],
+      "width": 185,
+      "height": 179,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__museum__skyward_guardian",
+      "path": "04_relics/museum/skyward_guardian.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1036,
+        441,
+        1204,
+        541
+      ],
+      "width": 168,
+      "height": 100,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__museum__three_spheres_emblem",
+      "path": "04_relics/museum/three_spheres_emblem.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        58,
+        422,
+        210,
+        596
+      ],
+      "width": 152,
+      "height": 174,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "05_cards__inscriptions__tidekeeper_fragment",
+      "path": "05_cards/inscriptions/tidekeeper_fragment.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        71,
+        671,
+        221,
+        865
+      ],
+      "width": 150,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__tidekeeper_fragment",
+      "path": "07_inscription_fragments/inscriptions/tidekeeper_fragment.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        77,
+        700,
+        215,
+        798
+      ],
+      "width": 138,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__sunken_rite_fragment",
+      "path": "05_cards/inscriptions/sunken_rite_fragment.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        234,
+        671,
+        375,
+        865
+      ],
+      "width": 141,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__sunken_rite_fragment",
+      "path": "07_inscription_fragments/inscriptions/sunken_rite_fragment.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        240,
+        700,
+        369,
+        798
+      ],
+      "width": 129,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__cyclone_script",
+      "path": "05_cards/inscriptions/cyclone_script.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        387,
+        671,
+        529,
+        865
+      ],
+      "width": 142,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__cyclone_script",
+      "path": "07_inscription_fragments/inscriptions/cyclone_script.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        393,
+        700,
+        522,
+        798
+      ],
+      "width": 129,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__wardens_mark",
+      "path": "05_cards/inscriptions/wardens_mark.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        540,
+        671,
+        681,
+        865
+      ],
+      "width": 141,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__wardens_mark",
+      "path": "07_inscription_fragments/inscriptions/wardens_mark.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        546,
+        700,
+        675,
+        798
+      ],
+      "width": 129,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__current_rune",
+      "path": "05_cards/inscriptions/current_rune.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        693,
+        671,
+        833,
+        865
+      ],
+      "width": 140,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__current_rune",
+      "path": "07_inscription_fragments/inscriptions/current_rune.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        699,
+        700,
+        827,
+        798
+      ],
+      "width": 128,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__highland_glyph",
+      "path": "05_cards/inscriptions/highland_glyph.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        845,
+        671,
+        986,
+        865
+      ],
+      "width": 141,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__highland_glyph",
+      "path": "07_inscription_fragments/inscriptions/highland_glyph.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        851,
+        700,
+        980,
+        798
+      ],
+      "width": 129,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__origin_sigil",
+      "path": "05_cards/inscriptions/origin_sigil.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        998,
+        671,
+        1139,
+        865
+      ],
+      "width": 141,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__origin_sigil",
+      "path": "07_inscription_fragments/inscriptions/origin_sigil.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1004,
+        700,
+        1133,
+        798
+      ],
+      "width": 129,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__inscriptions__fernwood_script",
+      "path": "05_cards/inscriptions/fernwood_script.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1151,
+        671,
+        1292,
+        865
+      ],
+      "width": 141,
+      "height": 194,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "07_inscription_fragments__inscriptions__fernwood_script",
+      "path": "07_inscription_fragments/inscriptions/fernwood_script.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1157,
+        700,
+        1285,
+        798
+      ],
+      "width": 128,
+      "height": 98,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "07_inscription_fragments__tidekeeper_covenant_tablet",
+      "path": "07_inscription_fragments/tidekeeper_covenant_tablet.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        612,
+        331,
+        896,
+        540
+      ],
+      "width": 284,
+      "height": 209,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__tidekeeper_carved_figure",
+      "path": "07_inscription_fragments/tidekeeper_carved_figure.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        63,
+        327,
+        253,
+        497
+      ],
+      "width": 190,
+      "height": 170,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__tidekeeper_piece_01",
+      "path": "07_inscription_fragments/tidekeeper_piece_01.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        902,
+        390,
+        968,
+        460
+      ],
+      "width": 66,
+      "height": 70,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__tidekeeper_piece_02",
+      "path": "07_inscription_fragments/tidekeeper_piece_02.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        977,
+        390,
+        1043,
+        460
+      ],
+      "width": 66,
+      "height": 70,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__tidekeeper_piece_03",
+      "path": "07_inscription_fragments/tidekeeper_piece_03.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1049,
+        390,
+        1115,
+        460
+      ],
+      "width": 66,
+      "height": 70,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__tidekeeper_piece_04",
+      "path": "07_inscription_fragments/tidekeeper_piece_04.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1122,
+        390,
+        1190,
+        460
+      ],
+      "width": 68,
+      "height": 70,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__rewards__baldur_crystal",
+      "path": "07_inscription_fragments/rewards/baldur_crystal.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1319,
+        589,
+        1417,
+        683
+      ],
+      "width": 98,
+      "height": 94,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__rewards__tidekeeper_relic",
+      "path": "07_inscription_fragments/rewards/tidekeeper_relic.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1430,
+        589,
+        1524,
+        683
+      ],
+      "width": 94,
+      "height": 94,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "07_inscription_fragments__rewards__exclusive_lore_scroll",
+      "path": "07_inscription_fragments/rewards/exclusive_lore_scroll.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1538,
+        589,
+        1632,
+        683
+      ],
+      "width": 94,
+      "height": 94,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "05_cards__mythics__three_spheres",
+      "path": "05_cards/mythics/three_spheres.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        63,
+        497,
+        246,
+        666
+      ],
+      "width": 183,
+      "height": 169,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__three_spheres",
+      "path": "04_relics/mythics/three_spheres.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        68,
+        525,
+        240,
+        618
+      ],
+      "width": 172,
+      "height": 93,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__aether_crown",
+      "path": "05_cards/mythics/aether_crown.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        258,
+        497,
+        435,
+        666
+      ],
+      "width": 177,
+      "height": 169,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__aether_crown",
+      "path": "04_relics/mythics/aether_crown.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        263,
+        525,
+        430,
+        618
+      ],
+      "width": 167,
+      "height": 93,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__fallen_oracle_mask",
+      "path": "05_cards/mythics/fallen_oracle_mask.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        447,
+        497,
+        626,
+        666
+      ],
+      "width": 179,
+      "height": 169,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__fallen_oracle_mask",
+      "path": "04_relics/mythics/fallen_oracle_mask.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        452,
+        525,
+        621,
+        618
+      ],
+      "width": 169,
+      "height": 93,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__navigators_astrolabe",
+      "path": "05_cards/mythics/navigators_astrolabe.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        637,
+        497,
+        815,
+        666
+      ],
+      "width": 178,
+      "height": 169,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__navigators_astrolabe",
+      "path": "04_relics/mythics/navigators_astrolabe.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        642,
+        525,
+        810,
+        618
+      ],
+      "width": 168,
+      "height": 93,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__skyward_blade",
+      "path": "05_cards/mythics/skyward_blade.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        828,
+        497,
+        1006,
+        666
+      ],
+      "width": 178,
+      "height": 169,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__skyward_blade",
+      "path": "04_relics/mythics/skyward_blade.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        833,
+        525,
+        1001,
+        618
+      ],
+      "width": 168,
+      "height": 93,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__orb_of_tides",
+      "path": "05_cards/mythics/orb_of_tides.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1019,
+        497,
+        1197,
+        666
+      ],
+      "width": 178,
+      "height": 169,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__orb_of_tides",
+      "path": "04_relics/mythics/orb_of_tides.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1024,
+        525,
+        1192,
+        618
+      ],
+      "width": 168,
+      "height": 93,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__phoenix_quill",
+      "path": "05_cards/mythics/phoenix_quill.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        63,
+        679,
+        246,
+        845
+      ],
+      "width": 183,
+      "height": 166,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__phoenix_quill",
+      "path": "04_relics/mythics/phoenix_quill.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        68,
+        708,
+        240,
+        792
+      ],
+      "width": 172,
+      "height": 84,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__chronos_hourglass",
+      "path": "05_cards/mythics/chronos_hourglass.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        258,
+        679,
+        435,
+        845
+      ],
+      "width": 177,
+      "height": 166,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__chronos_hourglass",
+      "path": "04_relics/mythics/chronos_hourglass.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        263,
+        708,
+        430,
+        792
+      ],
+      "width": 167,
+      "height": 84,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__tidekeepers_ring",
+      "path": "05_cards/mythics/tidekeepers_ring.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        447,
+        679,
+        626,
+        845
+      ],
+      "width": 179,
+      "height": 166,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__tidekeepers_ring",
+      "path": "04_relics/mythics/tidekeepers_ring.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        452,
+        708,
+        621,
+        792
+      ],
+      "width": 169,
+      "height": 84,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__celestial_armillary",
+      "path": "05_cards/mythics/celestial_armillary.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        637,
+        679,
+        815,
+        845
+      ],
+      "width": 178,
+      "height": 166,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__celestial_armillary",
+      "path": "04_relics/mythics/celestial_armillary.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        642,
+        708,
+        810,
+        792
+      ],
+      "width": 168,
+      "height": 84,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__trident_of_aegir",
+      "path": "05_cards/mythics/trident_of_aegir.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        828,
+        679,
+        1006,
+        845
+      ],
+      "width": 178,
+      "height": 166,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__trident_of_aegir",
+      "path": "04_relics/mythics/trident_of_aegir.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        833,
+        708,
+        1001,
+        792
+      ],
+      "width": 168,
+      "height": 84,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__mythics__worldroot_medallion",
+      "path": "05_cards/mythics/worldroot_medallion.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1019,
+        679,
+        1197,
+        845
+      ],
+      "width": 178,
+      "height": 166,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "04_relics__mythics__worldroot_medallion",
+      "path": "04_relics/mythics/worldroot_medallion.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1024,
+        708,
+        1192,
+        792
+      ],
+      "width": 168,
+      "height": 84,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "04_relics__mythics__three_spheres_detail",
+      "path": "04_relics/mythics/three_spheres_detail.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1020,
+        86,
+        1314,
+        293
+      ],
+      "width": 294,
+      "height": 207,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__mythics__trinity_set_emblem",
+      "path": "04_relics/mythics/trinity_set_emblem.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        68,
+        362,
+        145,
+        425
+      ],
+      "width": 77,
+      "height": 63,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__mythics__trinity_crown_reward",
+      "path": "04_relics/mythics/trinity_crown_reward.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        687,
+        366,
+        765,
+        424
+      ],
+      "width": 78,
+      "height": 58,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "05_cards__shop_featured__scan_pack_50",
+      "path": "05_cards/shop_featured/scan_pack_50.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        298,
+        448,
+        541,
+        665
+      ],
+      "width": 243,
+      "height": 217,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_featured__scan_pack_50",
+      "path": "06_shop_items/shop_featured/scan_pack_50.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        306,
+        483,
+        533,
+        578
+      ],
+      "width": 227,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_featured__expedition_bundle",
+      "path": "05_cards/shop_featured/expedition_bundle.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        553,
+        448,
+        790,
+        665
+      ],
+      "width": 237,
+      "height": 217,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_featured__expedition_bundle",
+      "path": "06_shop_items/shop_featured/expedition_bundle.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        561,
+        483,
+        782,
+        578
+      ],
+      "width": 221,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_featured__detector_upgrade_t2",
+      "path": "05_cards/shop_featured/detector_upgrade_t2.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        800,
+        448,
+        1039,
+        665
+      ],
+      "width": 239,
+      "height": 217,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_featured__detector_upgrade_t2",
+      "path": "06_shop_items/shop_featured/detector_upgrade_t2.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        809,
+        483,
+        1031,
+        578
+      ],
+      "width": 222,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_featured__explorer_cloak",
+      "path": "05_cards/shop_featured/explorer_cloak.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1049,
+        448,
+        1286,
+        665
+      ],
+      "width": 237,
+      "height": 217,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_featured__explorer_cloak",
+      "path": "06_shop_items/shop_featured/explorer_cloak.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1057,
+        483,
+        1278,
+        578
+      ],
+      "width": 221,
+      "height": 95,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_catalog__scan_pack_10",
+      "path": "05_cards/shop_catalog/scan_pack_10.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        295,
+        723,
+        448,
+        888
+      ],
+      "width": 153,
+      "height": 165,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_catalog__scan_pack_10",
+      "path": "06_shop_items/shop_catalog/scan_pack_10.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        301,
+        730,
+        442,
+        798
+      ],
+      "width": 141,
+      "height": 68,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_catalog__scan_pack_30",
+      "path": "05_cards/shop_catalog/scan_pack_30.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        462,
+        723,
+        616,
+        888
+      ],
+      "width": 154,
+      "height": 165,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_catalog__scan_pack_30",
+      "path": "06_shop_items/shop_catalog/scan_pack_30.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        468,
+        730,
+        610,
+        798
+      ],
+      "width": 142,
+      "height": 68,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_catalog__excavation_kit",
+      "path": "05_cards/shop_catalog/excavation_kit.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        629,
+        723,
+        783,
+        888
+      ],
+      "width": 154,
+      "height": 165,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_catalog__excavation_kit",
+      "path": "06_shop_items/shop_catalog/excavation_kit.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        635,
+        730,
+        777,
+        798
+      ],
+      "width": 142,
+      "height": 68,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_catalog__map_key",
+      "path": "05_cards/shop_catalog/map_key.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        794,
+        723,
+        950,
+        888
+      ],
+      "width": 156,
+      "height": 165,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_catalog__map_key",
+      "path": "06_shop_items/shop_catalog/map_key.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        800,
+        730,
+        944,
+        798
+      ],
+      "width": 144,
+      "height": 68,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_catalog__restoration_tools",
+      "path": "05_cards/shop_catalog/restoration_tools.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        962,
+        723,
+        1116,
+        888
+      ],
+      "width": 154,
+      "height": 165,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_catalog__restoration_tools",
+      "path": "06_shop_items/shop_catalog/restoration_tools.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        968,
+        730,
+        1110,
+        798
+      ],
+      "width": 142,
+      "height": 68,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "05_cards__shop_catalog__detector_upgrade_t3",
+      "path": "05_cards/shop_catalog/detector_upgrade_t3.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1128,
+        723,
+        1281,
+        888
+      ],
+      "width": 153,
+      "height": 165,
+      "kind": "card",
+      "note": "Card complet din mockup, inclusiv textele/raritatea/prețul demonstrativ."
+    },
+    {
+      "id": "06_shop_items__shop_catalog__detector_upgrade_t3",
+      "path": "06_shop_items/shop_catalog/detector_upgrade_t3.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1134,
+        730,
+        1275,
+        798
+      ],
+      "width": 141,
+      "height": 68,
+      "kind": "artwork",
+      "note": "Crop al zonei ilustrate, nu imagine originală izolată; pot rămâne ornamente sau etichete."
+    },
+    {
+      "id": "06_shop_items__explorer_bundle_hero",
+      "path": "06_shop_items/explorer_bundle_hero.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        442,
+        78,
+        954,
+        320
+      ],
+      "width": 512,
+      "height": 242,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__exploration__baldur_emblem",
+      "path": "04_relics/exploration/baldur_emblem.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1237,
+        529,
+        1306,
+        600
+      ],
+      "width": 69,
+      "height": 71,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__exploration__carved_stone",
+      "path": "04_relics/exploration/carved_stone.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1315,
+        529,
+        1384,
+        600
+      ],
+      "width": 69,
+      "height": 71,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__exploration__amber_crystal",
+      "path": "04_relics/exploration/amber_crystal.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1393,
+        529,
+        1462,
+        600
+      ],
+      "width": 69,
+      "height": 71,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__exploration__sapphire_ring",
+      "path": "04_relics/exploration/sapphire_ring.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1471,
+        529,
+        1540,
+        600
+      ],
+      "width": 69,
+      "height": 71,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "04_relics__exploration__inscription_tablet",
+      "path": "04_relics/exploration/inscription_tablet.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1549,
+        529,
+        1618,
+        600
+      ],
+      "width": 69,
+      "height": 71,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "06_shop_items__treasure_chest",
+      "path": "06_shop_items/treasure_chest.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        247,
+        775,
+        386,
+        869
+      ],
+      "width": 139,
+      "height": 94,
+      "kind": "artwork",
+      "note": ""
+    },
+    {
+      "id": "08_ui_components__home__header",
+      "path": "08_ui_components/home/header.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        83
+      ],
+      "width": 1672,
+      "height": 83,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__home__start_hunt_button",
+      "path": "08_ui_components/home/start_hunt_button.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        83,
+        438,
+        378,
+        503
+      ],
+      "width": 295,
+      "height": 65,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__home__connect_wallet_button",
+      "path": "08_ui_components/home/connect_wallet_button.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        394,
+        438,
+        624,
+        503
+      ],
+      "width": 230,
+      "height": 65,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__home__balance_widget",
+      "path": "08_ui_components/home/balance_widget.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        687,
+        13,
+        838,
+        71
+      ],
+      "width": 151,
+      "height": 58,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__home__compass",
+      "path": "08_ui_components/home/compass.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        1537,
+        85,
+        1647,
+        191
+      ],
+      "width": 110,
+      "height": 106,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__home__lantern_decor",
+      "path": "08_ui_components/home/lantern_decor.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        75,
+        734,
+        214,
+        912
+      ],
+      "width": 139,
+      "height": 178,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__home__bottom_compass_decor",
+      "path": "08_ui_components/home/bottom_compass_decor.png",
+      "source": "baldur_hunt_island_of_relics.png",
+      "source_crop_px": [
+        1438,
+        811,
+        1595,
+        937
+      ],
+      "width": 157,
+      "height": 126,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__exploration__header",
+      "path": "08_ui_components/exploration/header.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        66
+      ],
+      "width": 1672,
+      "height": 66,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__exploration__zone_detail_panel",
+      "path": "08_ui_components/exploration/zone_detail_panel.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1206,
+        101,
+        1643,
+        720
+      ],
+      "width": 437,
+      "height": 619,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__exploration__left_menu",
+      "path": "08_ui_components/exploration/left_menu.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        60,
+        349,
+        265,
+        578
+      ],
+      "width": 205,
+      "height": 229,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__exploration__scan_button",
+      "path": "08_ui_components/exploration/scan_button.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1226,
+        628,
+        1404,
+        686
+      ],
+      "width": 178,
+      "height": 58,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__exploration__excavate_button",
+      "path": "08_ui_components/exploration/excavate_button.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        1419,
+        626,
+        1630,
+        691
+      ],
+      "width": 211,
+      "height": 65,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__exploration__exploration_progress",
+      "path": "08_ui_components/exploration/exploration_progress.png",
+      "source": "baldur_hunt_the_tilted_stones.png",
+      "source_crop_px": [
+        234,
+        763,
+        1398,
+        876
+      ],
+      "width": 1164,
+      "height": 113,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__market__header",
+      "path": "08_ui_components/market/header.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        67
+      ],
+      "width": 1672,
+      "height": 67,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__market__market_tabs",
+      "path": "08_ui_components/market/market_tabs.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        52,
+        228,
+        783,
+        282
+      ],
+      "width": 731,
+      "height": 54,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__market__wallet_panel",
+      "path": "08_ui_components/market/wallet_panel.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        17,
+        294,
+        318,
+        392
+      ],
+      "width": 301,
+      "height": 98,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__market__filters_panel",
+      "path": "08_ui_components/market/filters_panel.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        17,
+        394,
+        318,
+        929
+      ],
+      "width": 301,
+      "height": 535,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__market__search_sort",
+      "path": "08_ui_components/market/search_sort.png",
+      "source": "baldur_hunt_auction_house.png",
+      "source_crop_px": [
+        571,
+        312,
+        1638,
+        356
+      ],
+      "width": 1067,
+      "height": 44,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__museum__header",
+      "path": "08_ui_components/museum/header.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        58
+      ],
+      "width": 1672,
+      "height": 58,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__museum__museum_tabs",
+      "path": "08_ui_components/museum/museum_tabs.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        86,
+        331,
+        1208,
+        391
+      ],
+      "width": 1122,
+      "height": 60,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__museum__collection_panel",
+      "path": "08_ui_components/museum/collection_panel.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        42,
+        410,
+        1216,
+        629
+      ],
+      "width": 1174,
+      "height": 219,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__museum__relic_detail_panel",
+      "path": "08_ui_components/museum/relic_detail_panel.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1242,
+        69,
+        1654,
+        635
+      ],
+      "width": 412,
+      "height": 566,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__museum__collection_overview",
+      "path": "08_ui_components/museum/collection_overview.png",
+      "source": "baldur_hunt_museum_of_relics.png",
+      "source_crop_px": [
+        1244,
+        649,
+        1654,
+        861
+      ],
+      "width": 410,
+      "height": 212,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__inscriptions__header",
+      "path": "08_ui_components/inscriptions/header.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        57
+      ],
+      "width": 1672,
+      "height": 57,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__inscriptions__selected_inscription_panel",
+      "path": "08_ui_components/inscriptions/selected_inscription_panel.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        48,
+        318,
+        1283,
+        608
+      ],
+      "width": 1235,
+      "height": 290,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__inscriptions__lore_panel",
+      "path": "08_ui_components/inscriptions/lore_panel.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1300,
+        294,
+        1647,
+        516
+      ],
+      "width": 347,
+      "height": 222,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__inscriptions__completion_rewards",
+      "path": "08_ui_components/inscriptions/completion_rewards.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1299,
+        524,
+        1647,
+        711
+      ],
+      "width": 348,
+      "height": 187,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__inscriptions__inscription_progress",
+      "path": "08_ui_components/inscriptions/inscription_progress.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        1299,
+        720,
+        1648,
+        868
+      ],
+      "width": 349,
+      "height": 148,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__inscriptions__decode_button",
+      "path": "08_ui_components/inscriptions/decode_button.png",
+      "source": "baldur_hunt_inscription_archive.png",
+      "source_crop_px": [
+        856,
+        547,
+        1079,
+        591
+      ],
+      "width": 223,
+      "height": 44,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__mythics__header",
+      "path": "08_ui_components/mythics/header.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        57
+      ],
+      "width": 1672,
+      "height": 57,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__mythics__trinity_set_panel",
+      "path": "08_ui_components/mythics/trinity_set_panel.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        63,
+        355,
+        993,
+        431
+      ],
+      "width": 930,
+      "height": 76,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__mythics__mythic_detail_panel",
+      "path": "08_ui_components/mythics/mythic_detail_panel.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1004,
+        69,
+        1657,
+        428
+      ],
+      "width": 653,
+      "height": 359,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__mythics__hall_of_fame",
+      "path": "08_ui_components/mythics/hall_of_fame.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1232,
+        456,
+        1655,
+        661
+      ],
+      "width": 423,
+      "height": 205,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__mythics__mythics_progress",
+      "path": "08_ui_components/mythics/mythics_progress.png",
+      "source": "vault_of_mythics_relic_gallery.png",
+      "source_crop_px": [
+        1231,
+        677,
+        1657,
+        857
+      ],
+      "width": 426,
+      "height": 180,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__shop__header",
+      "path": "08_ui_components/shop/header.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        0,
+        0,
+        1672,
+        54
+      ],
+      "width": 1672,
+      "height": 54,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__shop__shop_tabs",
+      "path": "08_ui_components/shop/shop_tabs.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        157,
+        348,
+        1507,
+        399
+      ],
+      "width": 1350,
+      "height": 51,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__shop__shop_categories",
+      "path": "08_ui_components/shop/shop_categories.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        15,
+        414,
+        280,
+        919
+      ],
+      "width": 265,
+      "height": 505,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__shop__cart",
+      "path": "08_ui_components/shop/cart.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1298,
+        414,
+        1659,
+        846
+      ],
+      "width": 361,
+      "height": 432,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__shop__checkout_button",
+      "path": "08_ui_components/shop/checkout_button.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1313,
+        772,
+        1646,
+        831
+      ],
+      "width": 333,
+      "height": 59,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__shop__bundle_button",
+      "path": "08_ui_components/shop/bundle_button.png",
+      "source": "baldur_hunt_explorer_shop_interface.png",
+      "source_crop_px": [
+        1245,
+        270,
+        1453,
+        316
+      ],
+      "width": 208,
+      "height": 46,
+      "kind": "ui_component",
+      "note": "Referință grafică statică; implementarea textului/butoanelor în HTML/CSS este recomandată."
+    },
+    {
+      "id": "08_ui_components__original__navigation",
+      "path": "08_ui_components/original/navigation.png",
+      "source": "image(6).webp",
+      "source_crop_px": [
+        0,
+        0,
+        984,
+        78
+      ],
+      "width": 984,
+      "height": 78,
+      "kind": "ui_component",
+      "note": ""
+    }
+  ]
+}
